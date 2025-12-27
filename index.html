@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of GURU PRASHANTH S, an AI/ML student focused on Physical AI automation and real-time systems.">
+    <title>GURU PRASHANTH S | AI & Automation Builder</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Material Symbols -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container navbar-content">
+            <a href="#" class="logo">GURU PRASHANTH S<span class="dot">.</span></a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Work</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    <span class="material-symbols-outlined">dark_mode</span>
+                </button>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text fade-in-up">
+                    <span class="eyebrow">Hi, I'm GURU PRASHANTH S</span>
+                    <h1>Building Real-Time <br><span class="highlight">AI Intelligence</span></h1>
+                    <p class="hero-subtext">
+                        2nd Year AIML Student. Obsessed with Physical AI automation and system-level thinking.
+                        I build tools that work, not just demos.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <h2>About Me</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="about-content fade-in-up delay-1">
+                    <p class="lead">
+                        I am a builder at heart. While others memorize theory, I experiment with
+                        <strong>real-world AI integration</strong>.
+                    </p>
+                    <p>
+                        My workflow is simple: <strong>Document → Experiment → Break → Rebuild</strong>.
+                        I don't just use AI; I create systems where AI acts as a reliable tool deeply integrated into
+                        automation workflows.
+                        My goal is to join a product-based company where I can apply this engineering mindset to solve
+                        actual problems.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-alt">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <h2>Skills & Tools</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="skills-grid fade-in-up delay-1">
+                    <!-- Workflow & Automation -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <span class="material-symbols-outlined">hub</span>
+                        </div>
+                        <h3>Automation</h3>
+                        <div class="tags">
+                            <span class="tag">Make.com</span>
+                            <span class="tag">n8n</span>
+                            <span class="tag">Zapier</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & LLMs -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <span class="material-symbols-outlined">psychology</span>
+                        </div>
+                        <h3>AI & LLMs</h3>
+                        <div class="tags">
+                            <span class="tag">Gemini AI</span>
+                            <span class="tag">OpenAI API</span>
+                            <span class="tag">LangChain</span>
+                        </div>
+                    </div>
+
+                    <!-- Development -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <span class="material-symbols-outlined">code</span>
+                        </div>
+                        <h3>Development</h3>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Google Sheets API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <h2>Featured Work</h2>
+                    <div class="divider"></div>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="automation">Automation</button>
+                        <button class="filter-btn" data-filter="ai">AI System</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card fade-in-up" data-category="automation ai">
+                        <div class="project-content">
+                            <div class="project-eyebrow">Automation Workflow</div>
+                            <h3>AI Automation Bot</h3>
+                            <p class="project-description">
+                                A complete content workflow that takes raw ideas from Google Sheets, processes them with
+                                Gemini AI for summarization, and instantly distributes them to Telegram, LinkedIn, and
+                                Facebook.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-icon" title="Google Sheets">Sheets</span>
+                                <span class="tech-icon" title="Gemini AI">Gemini</span>
+                                <span class="tech-icon" title="Make.com">Make</span>
+                            </div>
+                            <a href="#" class="btn-text">View Case Study <span
+                                    class="material-symbols-outlined">arrow_forward</span></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card fade-in-up delay-1" data-category="ai">
+                        <div class="project-content">
+                            <div class="project-eyebrow">Productivity</div>
+                            <h3>AI-Integrated To-Do List</h3>
+                            <p class="project-description">
+                                A smart task manager that doesn't just list items but prioritizes them using NLP.
+                                Features intelligent tagging and time estimation suggestions.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-icon" title="Python">Python</span>
+                                <span class="tech-icon" title="NLP">NLP</span>
+                            </div>
+                            <a href="#" class="btn-text">View details <span
+                                    class="material-symbols-outlined">arrow_forward</span></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card fade-in-up delay-2" data-category="ai">
+                        <div class="project-content">
+                            <div class="project-eyebrow">In Progress</div>
+                            <h3>AI-Assisted Trip Booking</h3>
+                            <p class="project-description">
+                                An ambitious system to automate travel planning. Inputs preferences and budget to
+                                generate itineraries and booking links.
+                                <br><em class="wip-tag">Construction in progress</em>
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-icon" title="React">React</span>
+                                <span class="tech-icon" title="API">Travel APIs</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bg-alt center-text">
+            <div class="container narrow-container">
+                <div class="section-header fade-in-up">
+                    <h2>Let's Build Something</h2>
+                    <p>I'm currently open for internships and collaborative projects in AI & Automation.</p>
+                </div>
+                <div class="contact-actions fade-in-up delay-1">
+                    <a href="mailto:contact@example.com" class="btn btn-primary big-btn">
+                        <span class="material-symbols-outlined">mail</span>
+                        Send me an email
+                    </a>
+                    <div class="social-links">
+                        <a href="https://github.com/tejgp" target="_blank" class="social-link"
+                            aria-label="GitHub">GitHub</a>
+                        <a href="https://linkedin.com" target="_blank" class="social-link"
+                            aria-label="LinkedIn">LinkedIn</a>
+                        <a href="#" class="social-link" aria-label="Download Resume">Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year">2025</span> GURU PRASHANTH S. Built with intention.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
